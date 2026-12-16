@@ -531,3 +531,9 @@ layers, and one phrase that ties it together:
 Flag values omitted to keep this write-up spoiler-light.
 
 — Spark.Cakes
+
+---
+
+## Series navigation
+
+[← SQ5](https://github.com/its-sparky/SQ5-AoC-2026-Silent-Night_writeup) · [SQ7 →](https://github.com/its-sparky/SQ7-AoC-2026-Peak404_writeup)
