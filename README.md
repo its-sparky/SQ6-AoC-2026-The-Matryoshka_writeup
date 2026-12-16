@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **Author** | Spark.Cakes |
+| **Series** | Advent of Cyber 2026 Side Quests |
 | **Difficulty** | Hard |
 | **Points** | 90 |
 | **Flags** | 6 / 6 captured (values redacted in this version) |
